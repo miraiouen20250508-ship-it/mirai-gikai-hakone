@@ -1,0 +1,1554 @@
+{
+  "fiscalYearLabel": "令和8年",
+  "yearOverview": "箱根町議会の令和8年は、1月臨時会と3月・6月・9月・12月の定例会4回の計5会期です。12月定例会（11月30日〜12月9日）は終了済みで公式議決結果が公表されており、令和9年3月定例会は開催予定としてのみ触れています。\n3月は一般会計当初予算142億2,300万円（前年度比+13.4%、全会計総額212億9,400万円で過去最大規模）をめぐり、固定資産税超過課税や森のふれあい館民間委託などを理由とする反対討論がありました。6月は宿泊税導入方針が表明され、事業系ごみ料金を改定する廃棄物条例改正が継続審査を経て原案可決（賛成10・反対1）。9月は1人1泊350円の宿泊税条例が全会一致で可決され、令和7年度決算12会計が全て認定されました。12月は給与・議員報酬改正などを可決し、第7次総合計画と都市計画マスタープラン・立地適正化計画は継続審査となりました。\n公式一覧掲載は報告・陳情・選挙等を含め計127件で、否決・不認定・不採択はなく、陳情14件は全て卓上配付です。議員別賛否は「はこね議会だより」に賛否が分かれた議案のみ公表され、その他は全員賛成と明記されているため、確認できた範囲で賛否数を掲載しています（12月分は次号未発行で未公表）。一般質問は定例会4回で延べ29人、代表質疑の区分は公式ページで確認できませんでした。答弁要旨は議会だよりPDFの抽出で正確に切り分けられなかったため、通告項目のみ掲載し、その旨を明記しています。",
+  "sessions": [
+    {
+      "id": "2026-01-extra1",
+      "name": "令和8年1月臨時会",
+      "type": "臨時会",
+      "startDate": "2026-01-14",
+      "endDate": "2026-01-14",
+      "status": "held",
+      "overview": "専決処分の承認1件と令和7年度一般会計補正予算（第5号）1件。議会だよりNo.224によれば、議案第1号は物価高対応子育て応援手当関連経費1,264万6千円の専決処分、議案第2号は町民1人5,000円を配付した物価高騰対策定額給付金給付事業（補正額5,879万2千円）を含む。いずれも全員賛成。",
+      "bills": [
+        {
+          "id": "2026-01-extra1-1",
+          "number": "議案第1号",
+          "title": "専決処分の承認を求めることについて",
+          "result": "承認",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "物価高対応子育て応援手当関連経費1,264万6千円の専決処分（議会だよりNo.224）。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1766452004881/index.html"
+        },
+        {
+          "id": "2026-01-extra1-2",
+          "number": "議案第2号",
+          "title": "令和7年度箱根町一般会計補正予算（第5号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "町民1人5,000円配付の物価高騰対策定額給付金給付事業など、補正額5,879万2千円（議会だよりNo.224）。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1766452004881/index.html"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://www.town.hakone.kanagawa.jp/www/contents/1766452004881/index.html"
+      ]
+    },
+    {
+      "id": "2026-03-regular1",
+      "name": "令和8年3月定例会",
+      "type": "定例会",
+      "startDate": "2026-02-18",
+      "endDate": "2026-03-17",
+      "status": "held",
+      "overview": "令和8年度当初予算が中心。一般会計142億2,300万円（前年度比13.4%増、特別・企業会計含む総額212億9,400万円で過去最大規模と報道・議会報告会資料）。重点はごみ処理広域化推進事業約24億5,800万円、箱根関所復元再整備、宮ノ下の温泉地域診療所建設、町制施行70周年。予算質疑では観光行事助成、町営住宅、仙石原小学校老朽化、高齢者バス回数券、湿生花園、診療所、防災、湯本地区公共施設利活用、帯状疱疹ワクチン、森のふれあい館、公園整備などが問われた。予算討論では日本共産党が固定資産税超過課税・敬老祝い金廃止・森のふれあい館民間委託・国保等の子ども子育て支援納付金上乗せを理由に反対、至誠会が観光回復と課題対応・次期総合計画策定の重要年として賛成。賛否が分かれた10件はいずれも賛成10・反対1（山田和江議員反対、議長は採決不参加）。議案第34号で総合計画・都市計画マスタープラン審査特別委員会設置を決議。追加提出4件（議案第35〜38号）を含む。議会だよりの議決件数表記は35件だが、番号は第3〜38号の36件で、内訳合計も36件となるため表記差は留保。",
+      "bills": [
+        {
+          "id": "2026-03-regular1-1",
+          "number": "議案第3号",
+          "title": "専決処分の承認を求めることについて",
+          "result": "承認",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "令和7年度一般会計補正予算（専決第2号）。衆議院議員選挙関連経費1,264万6千円（議会だよりNo.224。金額は議案第1号と同額表記のため要再確認）。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-2",
+          "number": "議案第4号",
+          "title": "箱根町職員の旅費に関する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-3",
+          "number": "議案第5号",
+          "title": "箱根町職員の給与に関する条例及び箱根町非常勤職員報酬及び費用弁償に関する条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-4",
+          "number": "議案第6号",
+          "title": "特別職の職員の給与に関する条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成10・反対1（反対：山田和江議員。議長は採決不参加。議会だより議員別議案賛否一覧）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-5",
+          "number": "議案第7号",
+          "title": "箱根町議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成10・反対1（反対：山田和江議員。議長は採決不参加。議会だより議員別議案賛否一覧）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-6",
+          "number": "議案第8号",
+          "title": "箱根町職員の勤務時間及び休暇等に関する条例及び箱根町職員の給与に関する条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-7",
+          "number": "議案第9号",
+          "title": "箱根町介護保険条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成10・反対1（反対：山田和江議員。議長は採決不参加。議会だより議員別議案賛否一覧）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-8",
+          "number": "議案第10号",
+          "title": "箱根町立宮城野保育園条例等の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-9",
+          "number": "議案第11号",
+          "title": "箱根町国民健康保険条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成10・反対1（反対：山田和江議員。議長は採決不参加。議会だより議員別議案賛否一覧）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-10",
+          "number": "議案第12号",
+          "title": "箱根町景観条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "景観法に基づく届出前の事前相談・事前協議手続きを明文化し、増築に係る届出対象行為と規模基準を明確化（議案提案理由）。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-11",
+          "number": "議案第13号",
+          "title": "箱根町消防団員等公務災害補償条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-12",
+          "number": "議案第14号",
+          "title": "箱根町火災予防条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-13",
+          "number": "議案第15号",
+          "title": "令和7年度箱根町一般会計補正予算（第6号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成10・反対1（反対：山田和江議員。議長は採決不参加。議会だより議員別議案賛否一覧）",
+          "summary": "補正額4,132万4千円。ふるさと納税寄付金1億円追加・促進事業4,672万円追加、要緊急安全確認大規模建築物耐震化補助の更正減など（議会だよりNo.224）。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-14",
+          "number": "議案第16号",
+          "title": "令和7年度箱根町国民健康保険特別会計補正予算（第3号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成10・反対1（反対：山田和江議員。議長は採決不参加。議会だより議員別議案賛否一覧）",
+          "summary": "補正額4,000万円。療養給付費・出産育児一時金追加など。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-15",
+          "number": "議案第17号",
+          "title": "令和7年度箱根町介護保険特別会計補正予算（第2号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "補正額84万2千円。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-16",
+          "number": "議案第18号",
+          "title": "令和7年度箱根町温泉特別会計補正予算（第1号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "補正額3,000万円。温泉基金積立金追加。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-17",
+          "number": "議案第19号",
+          "title": "令和7年度箱根町公共下水道事業会計補正予算（第3号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "補正額896万円。国庫補助金追加交付に伴う財源内訳更正など。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-18",
+          "number": "議案第20号",
+          "title": "令和8年度箱根町一般会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成10・反対1（反対：山田和江議員。議長は採決不参加。議会だより議員別議案賛否一覧）",
+          "summary": "142億2,300万円（前年度比13.4%増）。ごみ処理広域化推進事業約24億5,800万円、箱根関所復元再整備1億5,200万円、温泉地域診療所建設9,500万円等。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-19",
+          "number": "議案第21号",
+          "title": "令和8年度箱根町国民健康保険特別会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成10・反対1（反対：山田和江議員。議長は採決不参加。議会だより議員別議案賛否一覧）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-20",
+          "number": "議案第22号",
+          "title": "令和8年度箱根町後期高齢者医療特別会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成10・反対1（反対：山田和江議員。議長は採決不参加。議会だより議員別議案賛否一覧）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-21",
+          "number": "議案第23号",
+          "title": "令和8年度箱根町介護保険特別会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成10・反対1（反対：山田和江議員。議長は採決不参加。議会だより議員別議案賛否一覧）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-22",
+          "number": "議案第24号",
+          "title": "令和8年度箱根町温泉財産区特別会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-23",
+          "number": "議案第25号",
+          "title": "令和8年度箱根町宮城野財産区特別会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-24",
+          "number": "議案第26号",
+          "title": "令和8年度箱根町仙石原財産区特別会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-25",
+          "number": "議案第27号",
+          "title": "令和8年度箱根町蛸川財産区特別会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-26",
+          "number": "議案第28号",
+          "title": "令和8年度箱根町温泉特別会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-27",
+          "number": "議案第29号",
+          "title": "令和8年度箱根町育英奨学金特別会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-28",
+          "number": "議案第30号",
+          "title": "令和8年度箱根町水道事業会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "7億4,000万円（前年度比1.9%減、報道）。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-29",
+          "number": "議案第31号",
+          "title": "令和8年度箱根町公共下水道事業会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "30億800万円（前年度比4.9%増、報道）。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-30",
+          "number": "議案第32号",
+          "title": "工事請負契約の一部変更について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "箱根旧街道保存活用整備工事（畑宿千鳥橋上地区）。設計内容変更で612万7千円追加（議会だよりNo.224）。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-31",
+          "number": "議案第33号",
+          "title": "工事請負契約の一部変更について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "箱根関所復元施設再整備工事。設計内容変更で77万円追加（議会だよりNo.225訂正後）。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-32",
+          "number": "議案第34号",
+          "title": "総合計画・都市計画マスタープラン審査特別委員会の設置に関する決議",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "次期総合計画及び次期都市計画マスタープラン策定に議会も積極的に関わるため特別委員会を設置。議会議事案件。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-33",
+          "number": "議案第35号",
+          "title": "令和7年度箱根町国民健康保険特別会計補正予算（第4号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "追加提出。補正額126万2千円、高額医療費追加。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-34",
+          "number": "議案第36号",
+          "title": "令和7年度箱根町水道事業会計補正予算（第2号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "追加提出。補正額150万円、手当等。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-35",
+          "number": "議案第37号",
+          "title": "令和7年度箱根町公共下水道事業会計補正予算（第4号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "追加提出。継続費の補正。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        },
+        {
+          "id": "2026-03-regular1-36",
+          "number": "議案第38号",
+          "title": "箱根町指定金融機関の指定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "追加提出。今後の指定金融機関を横浜銀行とさがみ信用金庫の2金融機関の輪番制とする。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf"
+        }
+      ],
+      "questions": [
+        {
+          "member": "勝俣陽二",
+          "faction": "緑風クラブ",
+          "kind": "一般質問",
+          "topic": "町内における路線バスの料金に対する補助について",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html"
+        },
+        {
+          "member": "山田成宣",
+          "faction": "至誠会",
+          "kind": "一般質問",
+          "topic": "足柄幹線林道の一般道化を含めた新たな道路整備の必要性について",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html"
+        },
+        {
+          "member": "折橋尚道",
+          "faction": "至誠会",
+          "kind": "一般質問",
+          "topic": "ふるさと納税、より選ばれる自治体となるには／ふるさと納税、新たな返礼品開発に関する取り組みについて",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html"
+        },
+        {
+          "member": "勝俣泰彦",
+          "faction": "至誠会",
+          "kind": "一般質問",
+          "topic": "迷惑防止条例の制定について／多言語対応窓口等の設置について",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html"
+        },
+        {
+          "member": "鈴木美貴",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "topic": "防災力の強化について／持続可能なまちづくりについて／健康増進・コミュニティの活性化について",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html"
+        },
+        {
+          "member": "丸子英人",
+          "faction": "至誠会",
+          "kind": "一般質問",
+          "topic": "町長施政方針について",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html"
+        },
+        {
+          "member": "山田和江",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "topic": "ガソリンスタンドの閉鎖について／バス代の負担軽減について／雪害対策について",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.town.hakone.kanagawa.jp/www/genre/1000600000022/index.html",
+        "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/gikaidayori224.pdf",
+        "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/simple/3521208.pdf"
+      ],
+      "notes": "3月定例会の公式議決結果ページは調査時に直接確認できなかったため、議案資料と「はこね議会だより」No.224で全件を構成しています。議会だよりの議決件数表記（35件）と議案番号（第3〜38号の36件）に1件差があるため、次回確認時に公式ページと照合します。 一般質問は公式の通告項目を掲載しています。答弁要旨は議会だよりPDFの文字抽出で正確に切り分けられなかったため、推測を避けて未掲載です（12月分は議会だより未発行）。"
+    },
+    {
+      "id": "2026-06-regular2",
+      "name": "令和8年6月定例会",
+      "type": "定例会",
+      "startDate": "2026-06-10",
+      "endDate": "2026-06-19",
+      "status": "held",
+      "overview": "町長が宿泊税導入方針（令和10年4月めど、使途を特定しない法定外普通税を想定）を表明した会期。最大の論点は令和7年議案第111号（事業系一般廃棄物処理料金を1kg当たり18円から25円へ改定する廃棄物条例改正）で、令和7年12月定例会から継続審査・両常任委員会合同審査を経て、施行期日を令和8年10月1日から令和9年4月1日へ訂正（訂正許可）した上で原案可決（賛成10・反対1）。事業者代表とも協議し会計年度切替に配慮した経緯が議会だよりに記録。印鑑条例改正も賛成10・反対1、その他は全員賛成。行財政改革調査特別委員会中間報告で宿泊税検討（熱海市視察・横浜国立大学連携）も報告。",
+      "bills": [
+        {
+          "id": "2026-06-regular2-1",
+          "number": "議案第39号",
+          "title": "専決処分の承認を求めることについて",
+          "result": "承認",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "令和7年度一般会計補正予算（専決第3号）。降雪に伴う除雪関係経費3,420万円追加、予算総額158億5,275万7千円。令和8年3月31日専決。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-2",
+          "number": "議案第40号",
+          "title": "専決処分の承認を求めることについて",
+          "result": "承認",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "箱根町町税条例等の一部改正の専決処分。地方税法等改正に伴い軽自動車税環境性能割廃止、再エネ設備固定資産税軽減特例延長、ふるさと納税寄附金控除規定整備等。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-3",
+          "number": "議案第41号",
+          "title": "箱根町監査委員条例及び箱根町水道事業及び公共下水道事業の設置等に関する条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "地方自治法改正（令和8年9月24日施行）に伴う条文番号の改め。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-4",
+          "number": "議案第42号",
+          "title": "箱根町印鑑条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成10・反対1（反対：山田和江議員。議長は採決不参加。議会だより議員別議案賛否一覧）",
+          "summary": "特定在留カード等を利用してコンビニ等多機能端末機から印鑑登録証明書を交付できるよう改正。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-5",
+          "number": "議案第43号",
+          "title": "箱根町水道事業給水条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "災害その他非常の場合に町長以外の水道事業者または指定を受けた者による給水装置工事の施行を可能とする。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-6",
+          "number": "議案第44号",
+          "title": "箱根町消防団員等公務災害補償条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "政令改正に伴い葬祭補償額を315千円から330千円へ引上げ（令和8年4月1日以降の支給事由に適用）。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-7",
+          "number": "議案第45号",
+          "title": "令和8年度箱根町一般会計補正予算（第1号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "歳入歳出4,548万3千円追加、補正後総額142億6,848万3千円。継続費変更・地方債補正を含む。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-8",
+          "number": "議案第46号",
+          "title": "工事請負契約の締結について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "粗大ごみ処理施設基幹的設備改修工事。契約金額2億130万円、相手方・株式会社神鋼環境ソリューション東京支社。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-9",
+          "number": "議案第47号",
+          "title": "工事請負契約の締結について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "宮ノ下駐車場長寿命化改良工事（2工区）。契約金額9,089万3千円、相手方・株式会社勝俣組。宮ノ下駐車場整備事業の一環。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-10",
+          "number": "議案第48号",
+          "title": "工事請負契約の締結について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "仙石原町営住宅CD棟外壁及び屋根改修工事。契約金額9,680万円、相手方・株式会社勝俣工務店。町営住宅整備事業の一環。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-11",
+          "number": "議案第49号",
+          "title": "工事請負契約の締結について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "箱根関所復元再整備事業・復元施設再整備工事。契約金額1億2,265万円、相手方・株式会社勝俣工務店。一般競争入札不調後に見積合せ。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-12",
+          "number": "議案第50号",
+          "title": "物件供給契約の締結について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "小型動力ポンプ付積載車（第8分団・仙石原）購入。契約金額2,134万円、相手方・小川ポンプ工業株式会社東京事務所。消防車両整備事業（いすゞエルフ ダブルキャブ1台）。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-13",
+          "number": "議案第51号",
+          "title": "工事請負契約の一部変更について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "（仮称）温泉地域診療所建設工事。設計内容変更により契約金額1億8,205万円から1億9,245万6千円へ1,040万6千円増額。相手方・株式会社勝俣組。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-14",
+          "number": "議案第52号",
+          "title": "固定資産評価審査委員会委員の選任について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "塩川嘉昭氏（仙石原在住）の再任。任期満了（令和8年6月26日）に伴う選任同意。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-15",
+          "number": "町長提出案件",
+          "title": "議案第111号 箱根町廃棄物の減量化、資源化及び適正処理等に関する条例の一部を改正する条例の制定についての訂正の件",
+          "result": "許可",
+          "detailStatus": "pending",
+          "summary": "施行期日を令和8年10月1日から令和9年4月1日へ訂正する町側申出を許可。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-16",
+          "number": "報告第1号",
+          "title": "令和7年度箱根町一般会計予算継続費の逓次繰越しについて",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-17",
+          "number": "報告第2号",
+          "title": "令和7年度箱根町一般会計予算繰越明許費の繰越しについて",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-18",
+          "number": "報告第3号",
+          "title": "令和7年度箱根町一般会計予算の事故繰越しについて",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-19",
+          "number": "報告第4号",
+          "title": "令和7年度箱根町水道事業会計予算の繰越しについて",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-20",
+          "number": "報告第5号",
+          "title": "令和7年度箱根町公共下水道事業会計予算継続費の逓次繰越しについて",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-21",
+          "number": "報告第6号",
+          "title": "令和7年度箱根町公共下水道事業会計予算の繰越しについて",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-22",
+          "number": "報告第7号",
+          "title": "公益財団法人 箱根町文化・スポーツ財団経営状況の報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-23",
+          "number": "議案第111号（令和7年）",
+          "title": "箱根町廃棄物の減量化、資源化及び適正処理等に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成10・反対1（反対：山田和江議員。議長は採決不参加。議会だより議員別議案賛否一覧）",
+          "summary": "事業系一般廃棄物処理料金を1kg当たり18円から25円へ改定。令和7年12月定例会から継続審査・合同審査を経て施行期日を令和9年4月1日に訂正のうえ可決。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-24",
+          "number": "陳受第1号",
+          "title": "mRNAワクチン（レプリコンワクチンを含む）接種事業中止の意見書提出を求める陳情書",
+          "result": "卓上配付",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-25",
+          "number": "陳受第2号",
+          "title": "豊かな学びの実現にむけた教職員定数改善及び教育予算増額をはかるための2027年度政府予算に係る意見書採択の陳情について",
+          "result": "卓上配付",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-26",
+          "number": "陳受第3号",
+          "title": "地方財政の充実・強化を求める意見書を国に提出することを求める陳情書",
+          "result": "卓上配付",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-27",
+          "number": "陳受第4号",
+          "title": "公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情",
+          "result": "卓上配付",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-28",
+          "number": "議会議事案件",
+          "title": "行財政改革調査特別委員会中間報告について",
+          "result": "（結果表記なし）",
+          "detailStatus": "pending",
+          "summary": "公式一覧に結果表記なし。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-29",
+          "number": "議会議事案件",
+          "title": "閉会中の継続調査について",
+          "result": "（結果表記なし）",
+          "detailStatus": "pending",
+          "summary": "公式一覧に結果表記なし。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "id": "2026-06-regular2-30",
+          "number": "議会議事案件",
+          "title": "議員派遣の結果報告について",
+          "result": "（結果表記なし）",
+          "detailStatus": "pending",
+          "summary": "公式一覧に結果表記なし。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        }
+      ],
+      "questions": [
+        {
+          "member": "川口延明",
+          "faction": "緑風クラブ",
+          "kind": "一般質問",
+          "topic": "箱根関所及び箱根湿生花園の集客等について",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "member": "勝俣陽二",
+          "faction": "緑風クラブ",
+          "kind": "一般質問",
+          "topic": "箱根町における食品残渣の再利用について",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "member": "折橋尚道",
+          "faction": "至誠会",
+          "kind": "一般質問",
+          "topic": "空き家対策について／宮ノ下172番地の建物について、特定空家に指定し対策を講ずるべきでは",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "member": "稲葉親太郎",
+          "faction": "至誠会",
+          "kind": "一般質問",
+          "topic": "国道・県道・町道の維持管理を含む改修等について",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "member": "山田成宣",
+          "faction": "至誠会",
+          "kind": "一般質問",
+          "topic": "大規模開発に伴う森林伐採等、開発に伴う許可申請について／町内における防犯カメラの設置の必要性について",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "member": "勝俣泰彦",
+          "faction": "至誠会",
+          "kind": "一般質問",
+          "topic": "食品リサイクル循環プロジェクトについて",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "member": "鈴木美貴",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "topic": "有害鳥獣処理加工施設について／ごみステーションの管理等について／道路・観光インフラの安全確保と渋滞対策について／持続可能なまちづくりについて／救急対応と林野火災等について",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "member": "丸子英人",
+          "faction": "至誠会",
+          "kind": "一般質問",
+          "topic": "町政の方針や計画策定に際し、外部有識者の活用状況及び外部有識者を含めた審議会等の運用と運営について",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "member": "勝俣建吾",
+          "faction": "緑風クラブ",
+          "kind": "一般質問",
+          "topic": "空き家問題について／病児・病後児保育事業について",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        },
+        {
+          "member": "山田和江",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "topic": "イラン戦争による更なる物価高騰と資材不足から町民の暮らしと営業を守ることについて／ガソリンスタンドの誘致について／バス代の負担軽減について／電話交換手の復活と広報はこねについて",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html",
+        "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/web_Gikai-Hakone225.pdf"
+      ],
+      "notes": "公式ページには「人事案件に係る議案は掲載しておりません」との注記があります。掲載された同意案件は収録していますが、非掲載の人事案件の有無は未確認です。 一般質問は公式の通告項目を掲載しています。答弁要旨は議会だよりPDFの文字抽出で正確に切り分けられなかったため、推測を避けて未掲載です（12月分は議会だより未発行）。"
+    },
+    {
+      "id": "2026-09-regular3",
+      "name": "令和8年9月定例会",
+      "type": "定例会",
+      "startDate": "2026-08-25",
+      "endDate": "2026-10-02",
+      "status": "held",
+      "overview": "箱根町宿泊税条例（議案第53号）が行財政改革調査特別委員会付託・審査を経て全会一致で可決。1人1泊350円、令和10年4月導入目標、法定外普通税として総務大臣同意手続きへ。委員会は捕捉困難な宿泊業態の実態調査と特別徴収義務者への不公平感対策を強く求めた。令和7年度決算12会計は決算特別委員会（9名、4日間）審査のうえ全て認定。一般会計歳入164億5,659万円・歳出158億2,206万円、実質黒字6億3,452万7,367円、全会計歳入198億9,471万円余・歳出191億3,382万円余。ふるさと納税は過去最高33億円超、経常収支比率99.8%で財政硬直化が課題。決算討論では至誠会・緑風クラブが賛成、日本共産党が固定資産税超過課税と森のふれあい館民営化を理由に反対。議案第54・58・59・60号は賛成10・反対1、その他全員賛成。特別市の法制化反対意見書を可決、選挙管理委員・補充員選挙を実施。",
+      "bills": [
+        {
+          "id": "2026-09-regular3-1",
+          "number": "議案第53号",
+          "title": "箱根町宿泊税条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "地方税法第5条第3項に基づく法定外普通税。宿泊者1人1泊350円、令和10年4月導入目標、総務大臣同意が必要。行財政改革調査特別委員会審査を経て全会一致。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-2",
+          "number": "議案第54号",
+          "title": "令和8年度箱根町一般会計補正予算（第2号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成10・反対1（反対：山田和江議員。議長は採決不参加。議会だより議員別議案賛否一覧）",
+          "summary": "歳入歳出5億6,634万1千円追加、補正後総額148億3,482万4千円。サービスステーション整備支援事業（新規）、ごみ減量化・再利用推進事業追加等。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-3",
+          "number": "議案第55号",
+          "title": "令和8年度箱根町後期高齢者医療特別会計補正予算（第1号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "2,191万6千円追加、補正後総額4億9,691万6千円。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-4",
+          "number": "議案第56号",
+          "title": "令和8年度箱根町介護保険特別会計補正予算（第1号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "1,340万9千円追加、補正後総額15億1,440万9千円。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-5",
+          "number": "議案第57号",
+          "title": "令和8年度箱根町公共下水道事業会計補正予算（第1号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "資本的収入7万円減額、補正後総額11億2,208万8千円。企業債補正、管路施設・ポンプ場建設改良費の歳入更正減。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-6",
+          "number": "議案第58号",
+          "title": "令和7年度箱根町一般会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成10・反対1（反対：山田和江議員。議長は採決不参加。議会だより議員別議案賛否一覧）",
+          "summary": "歳入164億5,659万円・歳出158億2,206万円、実質黒字6億3,452万7,367円。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-7",
+          "number": "議案第59号",
+          "title": "令和7年度箱根町国民健康保険特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成10・反対1（反対：山田和江議員。議長は採決不参加。議会だより議員別議案賛否一覧）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-8",
+          "number": "議案第60号",
+          "title": "令和7年度箱根町後期高齢者医療特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成10・反対1（反対：山田和江議員。議長は採決不参加。議会だより議員別議案賛否一覧）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-9",
+          "number": "議案第61号",
+          "title": "令和7年度箱根町介護保険特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-10",
+          "number": "議案第62号",
+          "title": "令和7年度箱根町温泉財産区特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-11",
+          "number": "議案第63号",
+          "title": "令和7年度箱根町宮城野財産区特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-12",
+          "number": "議案第64号",
+          "title": "令和7年度箱根町仙石原財産区特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-13",
+          "number": "議案第65号",
+          "title": "令和7年度箱根町蛸川財産区特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-14",
+          "number": "議案第66号",
+          "title": "令和7年度箱根町温泉特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-15",
+          "number": "議案第67号",
+          "title": "令和7年度箱根町育英奨学金特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-16",
+          "number": "議案第68号",
+          "title": "令和7年度箱根町水道事業会計剰余金の処分及び決算の認定について",
+          "result": "可決及び認定",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-17",
+          "number": "議案第69号",
+          "title": "令和7年度箱根町公共下水道事業会計剰余金の処分及び決算の認定について",
+          "result": "可決及び認定",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-18",
+          "number": "議案第70号",
+          "title": "工事請負契約の一部変更について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "ごみ処理広域化推進事業・可燃ごみ中継施設及び剪定枝等ストックヤード整備工事。賃金・物価変動に基づき請負金額33億822万8千円から35億4,886万9千円へ2億4,064万1千円追加。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-19",
+          "number": "議案第71号",
+          "title": "教育委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "橋口裕子氏（湯河原町在住）の再任。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-20",
+          "number": "議案第72号",
+          "title": "人権擁護委員候補者の推薦について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "中村光章氏（湯本在住）の新任推薦。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-21",
+          "number": "報告第8号",
+          "title": "令和7年度箱根町一般会計継続費の精算報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-22",
+          "number": "報告第9号",
+          "title": "財政の健全化判断比率等について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-23",
+          "number": "議案第73号",
+          "title": "特別市の法制化反対を求める意見書の提出について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全員賛成（議長除く11人。議会だより「賛否が分かれた議案のみ掲載、その他は全員賛成」に基づく）",
+          "summary": "地方自治法第99条に基づき関係行政庁の長へ意見書提出。勝俣泰彦議員ほか提出。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-24",
+          "number": "陳受第5号",
+          "title": "奥山再生に関する陳情",
+          "result": "卓上配付",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-25",
+          "number": "陳受第6号",
+          "title": "令和9年度における「障害者の医療費助成制度」に関する陳情",
+          "result": "卓上配付",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-26",
+          "number": "陳受第7号",
+          "title": "令和9年度における「透析患者の通院への助成」に関する陳情",
+          "result": "卓上配付",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-27",
+          "number": "陳受第8号",
+          "title": "国に対し、OTC類似薬の追加負担の実施を見送ることを求める意見書提出の陳情",
+          "result": "卓上配付",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-28",
+          "number": "陳受第9号",
+          "title": "国に対し、OTC類似薬の追加負担の実施を見送ることを求める意見書提出の陳情書",
+          "result": "卓上配付",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-29",
+          "number": "議会議事案件",
+          "title": "選挙管理委員の選挙",
+          "result": "（結果表記なし）",
+          "detailStatus": "pending",
+          "summary": "議長指名選挙。安藤英夫・清野正子・土屋孝子・甲斐貞生の各氏（いずれも再任、議会だよりNo.226）。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-30",
+          "number": "議会議事案件",
+          "title": "選挙管理委員補充員の選挙",
+          "result": "（結果表記なし）",
+          "detailStatus": "pending",
+          "summary": "議長指名選挙。岡野恵美・湯川耕一・石井修・髙辻秀樹の各氏（いずれも再任）。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-31",
+          "number": "議会議事案件",
+          "title": "総合計画・都市計画マスタープラン審査特別委員会中間報告について",
+          "result": "（結果表記なし）",
+          "detailStatus": "pending",
+          "summary": "公式一覧に結果表記なし。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-32",
+          "number": "議会議事案件",
+          "title": "閉会中の継続調査について",
+          "result": "（結果表記なし）",
+          "detailStatus": "pending",
+          "summary": "公式一覧に結果表記なし。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "id": "2026-09-regular3-33",
+          "number": "議会議事案件",
+          "title": "議員派遣の結果報告について",
+          "result": "（結果表記なし）",
+          "detailStatus": "pending",
+          "summary": "公式一覧に結果表記なし。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        }
+      ],
+      "questions": [
+        {
+          "member": "鈴木美貴",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "topic": "箱根ジオパークについて／学校教育の充実と学校施設等の安全対策について／安心・安全なまちづくりについて／首都直下地震発生に備えた緊急対策推進基本計画について",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "member": "勝俣陽二",
+          "faction": "緑風クラブ",
+          "kind": "一般質問",
+          "topic": "町内におけるオーバーツーリズム問題について",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "member": "折橋尚道",
+          "faction": "至誠会",
+          "kind": "一般質問",
+          "topic": "地域医療の充実について／神奈川県保健医療計画について／救急医療体制の強化について",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "member": "丸子英人",
+          "faction": "至誠会",
+          "kind": "一般質問",
+          "topic": "人口の捉え方について／災害廃棄物について／今夏の町立観光施設及び生涯学習施設等の運営状況と今後の対応について",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "member": "稲葉親太郎",
+          "faction": "至誠会",
+          "kind": "一般質問",
+          "topic": "箱根の山の状況とハイキング関係について",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        },
+        {
+          "member": "山田和江",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "topic": "熊本地震を教訓とした防災について／町民の移動手段としての公共交通について",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html",
+        "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/simple/web_Gikai-Hakone226.pdf"
+      ],
+      "notes": "公式ページには「人事案件に係る議案は掲載しておりません」との注記があります。掲載された同意案件は収録していますが、非掲載の人事案件の有無は未確認です。 一般質問は公式の通告項目を掲載しています。答弁要旨は議会だよりPDFの文字抽出で正確に切り分けられなかったため、推測を避けて未掲載です（12月分は議会だより未発行）。"
+    },
+    {
+      "id": "2026-12-regular4",
+      "name": "令和8年12月定例会",
+      "type": "定例会",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-09",
+      "status": "held",
+      "overview": "2026年12月15日時点で終了済みで、公式議決結果ページに全件の結果が公表済み。給与・議員報酬条例改正、子育て支援基準条例、補正予算5件などを可決。第7次総合計画（議案第89号）と第4次都市計画マスタープラン及び立地適正化計画（議案第90号）は継続審査となり、次期計画策定が持ち越しとなった点が最大の論点。陳情5件は全て卓上配付。南足柄市外四ケ市町組合議会議員選挙、両常任委員会中間報告、閉会中継続調査を実施。議員別賛否は議会だより次号（令和9年2月号見込み）未発行のため未公表。",
+      "bills": [
+        {
+          "id": "2026-12-regular4-1",
+          "number": "議案第74号",
+          "title": "専決処分の承認を求めることについて",
+          "result": "承認",
+          "detailStatus": "pending",
+          "summary": "詳細は議案・議案資料PDF（公式ページリンク）で要確認。議員別賛否は未公表。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "id": "2026-12-regular4-2",
+          "number": "議案第75号",
+          "title": "箱根町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "summary": "詳細は議案・議案資料PDF（公式ページリンク）で要確認。議員別賛否は未公表。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "id": "2026-12-regular4-3",
+          "number": "議案第76号",
+          "title": "箱根町職員の給与に関する条例及び箱根町非常勤職員報酬及び費用弁償に関する条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "summary": "詳細は議案・議案資料PDF（公式ページリンク）で要確認。議員別賛否は未公表。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "id": "2026-12-regular4-4",
+          "number": "議案第77号",
+          "title": "特別職の職員の給与に関する条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "summary": "詳細は議案・議案資料PDF（公式ページリンク）で要確認。議員別賛否は未公表。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "id": "2026-12-regular4-5",
+          "number": "議案第78号",
+          "title": "箱根町議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "summary": "詳細は議案・議案資料PDF（公式ページリンク）で要確認。議員別賛否は未公表。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "id": "2026-12-regular4-6",
+          "number": "議案第79号",
+          "title": "箱根町特定教育・保育施設及び特定地域型保育事業並びに特定子ども・子育て支援施設等の運営に関する基準を定める条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "summary": "詳細は議案・議案資料PDF（公式ページリンク）で要確認。議員別賛否は未公表。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "id": "2026-12-regular4-7",
+          "number": "議案第80号",
+          "title": "箱根町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "summary": "詳細は議案・議案資料PDF（公式ページリンク）で要確認。議員別賛否は未公表。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "id": "2026-12-regular4-8",
+          "number": "議案第81号",
+          "title": "箱根町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "summary": "詳細は議案・議案資料PDF（公式ページリンク）で要確認。議員別賛否は未公表。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "id": "2026-12-regular4-9",
+          "number": "議案第82号",
+          "title": "箱根町火災予防条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "summary": "詳細は議案・議案資料PDF（公式ページリンク）で要確認。議員別賛否は未公表。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "id": "2026-12-regular4-10",
+          "number": "議案第83号",
+          "title": "令和8年度箱根町一般会計補正予算（第3号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "summary": "詳細は議案・議案資料PDF（公式ページリンク）で要確認。議員別賛否は未公表。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "id": "2026-12-regular4-11",
+          "number": "議案第84号",
+          "title": "令和8年度箱根町国民健康保険特別会計補正予算（第1号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "summary": "詳細は議案・議案資料PDF（公式ページリンク）で要確認。議員別賛否は未公表。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "id": "2026-12-regular4-12",
+          "number": "議案第85号",
+          "title": "令和8年度箱根町後期高齢者医療特別会計補正予算（第2号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "summary": "詳細は議案・議案資料PDF（公式ページリンク）で要確認。議員別賛否は未公表。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "id": "2026-12-regular4-13",
+          "number": "議案第86号",
+          "title": "令和8年度箱根町温泉特別会計補正予算（第1号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "summary": "詳細は議案・議案資料PDF（公式ページリンク）で要確認。議員別賛否は未公表。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "id": "2026-12-regular4-14",
+          "number": "議案第87号",
+          "title": "令和8年度箱根町水道事業会計補正予算（第1号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "summary": "詳細は議案・議案資料PDF（公式ページリンク）で要確認。議員別賛否は未公表。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "id": "2026-12-regular4-15",
+          "number": "議案第88号",
+          "title": "工事請負契約の一部変更について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "summary": "詳細は議案・議案資料PDF（公式ページリンク）で要確認。議員別賛否は未公表。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "id": "2026-12-regular4-16",
+          "number": "議案第89号",
+          "title": "箱根町第7次総合計画の策定について",
+          "result": "継続審査",
+          "detailStatus": "pending",
+          "summary": "総合計画・都市計画マスタープラン審査特別委員会で審査中。12月定例会では議決に至らず継続審査。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "id": "2026-12-regular4-17",
+          "number": "議案第90号",
+          "title": "箱根町第4次都市計画マスタープラン及び箱根町立地適正化計画の策定について",
+          "result": "継続審査",
+          "detailStatus": "pending",
+          "summary": "総合計画・都市計画マスタープラン審査特別委員会で審査中。12月定例会では議決に至らず継続審査。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "id": "2026-12-regular4-18",
+          "number": "陳受第10号",
+          "title": "夜勤規制と大幅増員で安全・安心の医療・介護の実現を求める陳情書",
+          "result": "卓上配付",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "id": "2026-12-regular4-19",
+          "number": "陳受第11号",
+          "title": "安全・安心の医療・介護提供体制を守るため、医療・介護・障害福祉等報酬のさらなる引き上げを求める陳情書",
+          "result": "卓上配付",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "id": "2026-12-regular4-20",
+          "number": "陳受第12号",
+          "title": "非核三原則の尊重と堅持を求める意見書を国に提出することを求める陳情書",
+          "result": "卓上配付",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "id": "2026-12-regular4-21",
+          "number": "陳受第13号",
+          "title": "神奈川県に私学助成の拡充を求める意見書の提出を求める陳情",
+          "result": "卓上配付",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "id": "2026-12-regular4-22",
+          "number": "陳受第14号",
+          "title": "国に私学助成の拡充を求める意見書の提出を求める陳情",
+          "result": "卓上配付",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "id": "2026-12-regular4-23",
+          "number": "議会議事案件",
+          "title": "南足柄市外四ケ市町組合議会議員の選挙",
+          "result": "（結果表記なし）",
+          "detailStatus": "pending",
+          "summary": "公式一覧に結果・当選者表記なし。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "id": "2026-12-regular4-24",
+          "number": "議会議事案件",
+          "title": "総務企画観光常任委員会中間報告について",
+          "result": "（結果表記なし）",
+          "detailStatus": "pending",
+          "summary": "公式一覧に結果・当選者表記なし。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "id": "2026-12-regular4-25",
+          "number": "議会議事案件",
+          "title": "教育福祉環境常任委員会中間報告について",
+          "result": "（結果表記なし）",
+          "detailStatus": "pending",
+          "summary": "公式一覧に結果・当選者表記なし。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "id": "2026-12-regular4-26",
+          "number": "議会議事案件",
+          "title": "閉会中の継続調査について",
+          "result": "（結果表記なし）",
+          "detailStatus": "pending",
+          "summary": "公式一覧に結果・当選者表記なし。",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        }
+      ],
+      "questions": [
+        {
+          "member": "川口延明",
+          "faction": "緑風クラブ",
+          "kind": "一般質問",
+          "topic": "自治体DXの推進とAI（人工知能）の利活用について",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "member": "鈴木美貴",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "topic": "町のDXの進捗状況及びAI・生成AI活用の現状と今後について／外国人住民への支援策とふるさと登録制度について／通級による指導の増加と5歳児健診について／電子投票の導入と投票時間の繰り上げについて",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "member": "勝俣建吾",
+          "faction": "緑風クラブ",
+          "kind": "一般質問",
+          "topic": "役場業務の効率化の推進について",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "member": "丸子英人",
+          "faction": "至誠会",
+          "kind": "一般質問",
+          "topic": "入札について／災害発生時の町の対応と国・県及び自衛隊との連携について",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "member": "勝俣泰彦",
+          "faction": "至誠会",
+          "kind": "一般質問",
+          "topic": "観光客等の移動手段としての新たな観光交通システムの導入について／ふるさと納税ポータルサイトについて／公共下水道事業施設の経年劣化における対応について",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        },
+        {
+          "member": "山田和江",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "topic": "介護保険の改善について／補聴器購入補助制度について／大規模宿泊施設建設の規制について",
+          "sourceUrl": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+      ],
+      "notes": "12月定例会は終了済みで公式議決結果は全件公表済みです。議員別賛否は「はこね議会だより」次号未発行のため未公表で、賛否数は掲載していません。各議案の概要も公式資料で確認できた範囲に限ります。 一般質問は公式の通告項目を掲載しています。答弁要旨は議会だよりPDFの文字抽出で正確に切り分けられなかったため、推測を避けて未掲載です（12月分は議会だより未発行）。"
+    },
+    {
+      "id": "2027-03-regular1",
+      "name": "令和9年3月定例会（開催予定）",
+      "type": "定例会",
+      "status": "upcoming",
+      "overview": "開催予定としてのみ触れ、資料は入れていません。",
+      "bills": [],
+      "questions": []
+    }
+  ],
+  "members": [
+    {
+      "name": "村野由紀子",
+      "faction": "至誠会",
+      "role": "議長",
+      "note": "公明党"
+    },
+    {
+      "name": "稲葉親太郎",
+      "faction": "至誠会",
+      "role": "副議長"
+    },
+    {
+      "name": "山田和江",
+      "faction": "無会派",
+      "note": "日本共産党"
+    },
+    {
+      "name": "勝俣建吾",
+      "faction": "緑風クラブ"
+    },
+    {
+      "name": "鈴木美貴",
+      "faction": "無会派"
+    },
+    {
+      "name": "丸子英人",
+      "faction": "至誠会"
+    },
+    {
+      "name": "勝俣陽二",
+      "faction": "緑風クラブ"
+    },
+    {
+      "name": "川口延明",
+      "faction": "緑風クラブ"
+    },
+    {
+      "name": "山田成宣",
+      "faction": "至誠会"
+    },
+    {
+      "name": "折橋尚道",
+      "faction": "至誠会"
+    },
+    {
+      "name": "勝俣泰彦",
+      "faction": "至誠会"
+    },
+    {
+      "name": "沖津弘幸",
+      "faction": "至誠会"
+    }
+  ],
+  "memberNote": "定数12人・現員12人（欠員なし、任期：令和7年9月30日〜令和11年9月29日）。議長・村野由紀子（至誠会）、副議長・稲葉親太郎（至誠会）。会派構成は至誠会7人、緑風クラブ3人、無会派2人です。正副議長の選出日は公式資料で未確認です。",
+  "sources": [
+    {
+      "label": "箱根町議会 公式サイト",
+      "url": "https://www.town.hakone.kanagawa.jp/www/genre/1000600000022/index.html"
+    },
+    {
+      "label": "令和8年12月定例会 議決結果",
+      "url": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html"
+    },
+    {
+      "label": "令和8年9月定例会 議決結果",
+      "url": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html"
+    },
+    {
+      "label": "令和8年6月定例会 議決結果",
+      "url": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html"
+    },
+    {
+      "label": "令和8年1月臨時会 議決結果",
+      "url": "https://www.town.hakone.kanagawa.jp/www/contents/1766452004881/index.html"
+    },
+    {
+      "label": "はこね議会だより",
+      "url": "https://www.town.hakone.kanagawa.jp/www/contents/1769477593761/index.html"
+    },
+    {
+      "label": "議員紹介",
+      "url": "https://www.town.hakone.kanagawa.jp/www/contents/1694675329346/index.html"
+    }
+  ]
+}
